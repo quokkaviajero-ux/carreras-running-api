@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:runedia.mundodeportivo.com)",
+      "WebFetch(domain:www.runnea.com)",
+      "WebFetch(domain:carreras.zonarunners.es)",
+      "WebSearch",
+      "Bash(cd:*)",
+      "Bash(python:*)",
+      "Bash(del:*)"
+    ]
+  }
+}
